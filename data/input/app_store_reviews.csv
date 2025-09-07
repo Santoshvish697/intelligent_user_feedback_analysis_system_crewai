@@ -1,0 +1,101 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+101,Google Play,1,App crashes when I try to open the camera feature. Unusable since the last update. Please fix this ASAP!,TechUser2024,8/20/2024,3.2.1
+102,App Store,5,Amazing app! The new interface is so clean and intuitive. Love how fast everything loads now.,Sarah_M,8/19/2024,3.2.1
+103,Google Play,2,Can't login since update to version 3.2.1. Keep getting error message. Tried uninstalling and reinstalling but no luck.,AndroidFan92,8/21/2024,3.2.1
+104,App Store,4,Would love to see dark mode added in future updates. Otherwise great app with solid functionality.,DarkModeNeeded,8/18/2024,3.1.8
+105,Google Play,1,Data sync not working at all. Lost all my progress and settings. Very disappointed with this app.,ProgressLost,8/22/2024,3.2.0
+106,App Store,5,Works perfectly! Been using for 6 months and never had any issues. Highly recommend to everyone.,HappyCustomer01,8/17/2024,3.1.8
+107,Google Play,3,App is okay but too expensive for what it offers. Subscription model is overpriced compared to competitors.,BudgetConscious,8/20/2024,3.2.1
+108,App Store,1,Terrible customer service. Sent multiple emails about billing issues with no response. Avoid this app!,FrustratedUser,8/19/2024,3.1.9
+109,Google Play,2,App is extremely slow on my Samsung Galaxy S22. Takes forever to load basic features. Needs optimization.,SlowPhone,8/21/2024,3.2.1
+110,App Store,4,Please add widget support for iOS! Would make the app much more convenient for quick access to key features.,WidgetWanter,8/18/2024,3.1.8
+111,Google Play,5,Love the new feature that was added in the latest update! Makes my workflow so much more efficient.,WorkflowGuru,8/22/2024,3.2.1
+112,App Store,1,SCAM ALERT! This app charged me twice for premium subscription. Money gone from account but no premium features unlocked.,ScamVictim,8/20/2024,3.1.9
+113,Google Play,3,Missing functionality for bulk operations. Would be a 5-star app if you could select multiple items at once.,BulkEditor,8/19/2024,3.2.0
+114,App Store,2,Battery drain is insane! App uses 40% battery in just 1 hour. iPhone gets hot too. Please fix!,BatteryDrain,8/21/2024,3.2.1
+115,Google Play,4,Great app overall but could use better tutorial for new users. Interface can be confusing at first.,TutorialNeeded,8/18/2024,3.1.8
+116,App Store,5,Outstanding update! The bugs from previous version are all fixed. App runs smoothly now.,BugHunter,8/22/2024,3.2.1
+117,Google Play,1,Won't even open anymore after latest update. Just shows white screen then crashes. Completely broken!,WhiteScreen,8/20/2024,3.2.1
+118,App Store,3,Decent app but notifications are annoying. Too many unnecessary alerts. Need better notification settings.,NotificationSpam,8/19/2024,3.1.9
+119,Google Play,4,Would love to see integration with Google Calendar. That would make this app perfect for my needs.,CalendarIntegration,8/21/2024,3.2.0
+120,App Store,2,Interface is too cluttered. Hard to find basic functions. Needs better UX design and organization.,ClutteredUI,8/18/2024,3.1.8
+121,Google Play,5,Perfect app for my business needs! Customer support is also very responsive and helpful.,BusinessUser,8/22/2024,3.2.1
+122,App Store,1,GET RICH QUICK! Make $500 daily with this amazing system! Click my profile for details!!! 💰💰💰,SpamBot123,8/20/2024,3.1.9
+123,Google Play,3,App works fine but premium subscription is too expensive. Should offer more affordable pricing tiers.,PricingConcern,8/19/2024,3.2.1
+124,App Store,4,Love the app but please add Face ID support! Having to type password every time is inconvenient.,FaceIDPlease,8/21/2024,3.1.8
+125,Google Play,1,Keeps losing my data randomly. Hours of work gone multiple times. Can't trust this app anymore.,DataLoss,8/18/2024,3.2.0
+126,App Store,5,This app changed my life! So well designed and feature-rich. Worth every penny of the subscription!,LifeChanger,8/22/2024,3.2.1
+127,Google Play,2,Search function doesn't work properly. Can never find what I'm looking for even when I know it's there.,SearchBroken,8/20/2024,3.2.1
+128,App Store,4,Great app! Only complaint is that offline mode doesn't sync properly when back online. Please fix.,OfflineSync,8/19/2024,3.1.9
+129,Google Play,1,asdkjfh aslkdj flaskdjf random text here nothing makes sense spam review ignore this completely random,RandomSpammer,8/21/2024,3.2.0
+130,App Store,3,App is good but needs better export options. Can only export to PDF but need Excel and CSV formats too.,ExportNeeds,8/18/2024,3.1.8
+131,Google Play,5,Excellent app with regular updates! Developer clearly cares about user feedback and fixing issues quickly.,RegularUpdates,8/22/2024,3.2.1
+132,App Store,1,Worst app ever! Deleted all my photos without warning during sync process. Lost precious family memories!,PhotosDeleted,8/20/2024,3.1.9
+133,Google Play,2,Login screen freezes constantly. Have to force close and reopen app multiple times just to get in.,LoginFreeze,8/19/2024,3.2.1
+134,App Store,4,Please add Apple Watch integration! Would be perfect for quick notifications and basic controls.,WatchIntegration,8/21/2024,3.1.8
+135,Google Play,3,App crashes when trying to share content to other apps. Otherwise works fine for basic functionality.,ShareCrash,8/18/2024,3.2.0
+136,App Store,5,Amazing customer support! Had an issue and they resolved it within 2 hours. Fantastic service!,SupportFan,8/22/2024,3.2.1
+137,Google Play,1,FREE NETFLIX ACCOUNTS AVAILABLE! Visit my website for unlimited streaming! Don't miss out on this offer!,NetflixSpam,8/20/2024,3.1.9
+138,App Store,2,App takes up way too much storage space. 2GB for basic functionality is excessive. Needs compression.,StorageHog,8/19/2024,3.2.1
+139,Google Play,4,Love the new theme options! Please add more color schemes and customization features in future updates.,ThemeOptions,8/21/2024,3.1.8
+140,App Store,1,Can't cancel subscription! Tried everything but money keeps getting charged. This should be illegal!,CantCancel,8/18/2024,3.2.0
+141,Google Play,5,"Perfect for what I need! Simple, clean interface with all essential features. No unnecessary bloat.",CleanInterface,8/22/2024,3.2.1
+142,App Store,3,App is decent but lacks keyboard shortcuts on iPad. Would speed up productivity significantly.,KeyboardShortcuts,8/20/2024,3.1.9
+143,Google Play,1,Audio doesn't work at all. Complete silence even with volume up and headphones connected. Useless!,NoAudio,8/19/2024,3.2.1
+144,App Store,4,Great app! Would love to see collaboration features for team projects. That would make it perfect.,TeamCollaboration,8/21/2024,3.1.8
+145,Google Play,2,Constant pop-up ads are incredibly annoying. Paid for premium but ads still show up everywhere.,AdsPremium,8/18/2024,3.2.0
+146,App Store,5,Love the new feature! Works exactly as advertised and makes my daily routine so much easier.,NewFeatureLove,8/22/2024,3.2.1
+147,Google Play,1,WINNING LOTTERY NUMBERS GUARANTEED! Buy my secret system for only $29.99! Limited time offer!!!,LotteryScam,8/20/2024,3.1.9
+148,App Store,3,App works but customer service is very slow to respond. Took 5 days to get answer to simple question.,SlowSupport,8/19/2024,3.2.1
+149,Google Play,4,Please add backup to Google Drive! Currently only supports Dropbox which I don't use.,DriveBackup,8/21/2024,3.1.8
+150,App Store,1,App deleted itself from my phone randomly. All data gone. This is unacceptable! Never using again.,AppDeleted,8/18/2024,3.2.0
+151,Google Play,5,Incredible app! Has everything I need and more. User interface is intuitive and response time is fast.,IncredibleApp,8/22/2024,3.2.1
+152,App Store,2,Video playback is broken. Videos won't load or play at all. Audio works fine but no video content.,VideoBroken,8/20/2024,3.1.9
+153,Google Play,3,Good app but needs better filtering options. Current filters are too basic for advanced searches.,BetterFilters,8/19/2024,3.2.1
+154,App Store,4,Love the app! Only issue is that it doesn't work properly in landscape mode on iPad. Please fix.,LandscapeIssue,8/21/2024,3.1.8
+155,Google Play,1,Microphone permission doesn't work. App says no permission even though I granted it multiple times.,MicPermission,8/18/2024,3.2.0
+156,App Store,5,"Perfect app! Does exactly what it promises. Clean design, fast performance, great value for money.",PerfectApp,8/22/2024,3.2.1
+157,Google Play,2,hjkl;' mnbvcx dfghjk random keyboard mashing spam review ignore completely makes no sense at all,KeyboardMash,8/20/2024,3.1.9
+158,App Store,3,App is okay but missing sync with iCloud. Would be much better with proper cloud integration.,iCloudSync,8/19/2024,3.2.1
+159,Google Play,4,Great app! Please add voice commands for hands-free operation. Would be very useful while driving.,VoiceCommands,8/21/2024,3.1.8
+160,App Store,1,Settings menu completely broken. Can't change any preferences. App stuck with default settings forever.,SettingsBroken,8/18/2024,3.2.0
+161,Google Play,5,Outstanding app with excellent features! Regular updates show the developers really care about users.,OutstandingApp,8/22/2024,3.2.1
+162,App Store,2,Font size too small and no way to increase it. Very hard to read on iPhone. Accessibility issue.,FontTooSmall,8/20/2024,3.1.9
+163,Google Play,3,App works but could use better organization. Too many menu levels to reach basic functions.,BetterOrganization,8/19/2024,3.2.1
+164,App Store,4,Love the app! Would be perfect with support for external keyboards and mouse on iPad.,ExternalKeyboard,8/21/2024,3.1.8
+165,Google Play,1,Camera integration completely broken. Can't take photos or scan documents. Main feature doesn't work!,CameraBroken,8/18/2024,3.2.0
+166,App Store,5,Fantastic app! User-friendly interface and powerful features. Exactly what I was looking for!,FantasticApp,8/22/2024,3.2.1
+167,Google Play,1,MAKE MONEY FROM HOME! Earn $1000 weekly working part-time! Visit my profile for amazing opportunity!,WorkFromHome,8/20/2024,3.1.9
+168,App Store,3,Decent app but lacks tutorial or help documentation. Had to figure everything out through trial and error.,NeedsTutorial,8/19/2024,3.2.1
+169,Google Play,4,Great app! Please add widgets for Android home screen. Quick access would improve user experience.,AndroidWidgets,8/21/2024,3.1.8
+170,App Store,2,Location services don't work properly. App can't find my location even with GPS enabled and permissions granted.,LocationBroken,8/18/2024,3.2.0
+171,Google Play,5,Amazing app with incredible functionality! Worth every penny and more. Highly recommended to everyone!,AmazingApp,8/22/2024,3.2.1
+172,App Store,1,Push notifications never work. Missing important alerts all the time. Defeats the purpose of having the app.,NotificationsFail,8/20/2024,3.1.9
+173,Google Play,3,App is good but user interface could be more modern. Looks outdated compared to similar apps.,ModernUI,8/19/2024,3.2.1
+174,App Store,4,Excellent app! Only missing feature is ability to print directly from the app. Would complete the package.,DirectPrint,8/21/2024,3.1.8
+175,Google Play,1,Bluetooth connectivity completely broken. Can't connect to any devices. Makes app practically useless.,BluetoothBroken,8/18/2024,3.2.0
+176,App Store,5,"Love this app so much! Perfect design, great features, excellent performance. Couldn't ask for more!",LoveThisApp,8/22/2024,3.2.1
+177,Google Play,2,qwerty 12345 asdfgh random spam text here ignore this review completely nonsensical content posted,QwertySpam,8/20/2024,3.1.9
+178,App Store,3,Good app but needs better customer support. Live chat would be much better than email-only support.,LiveChatNeeded,8/19/2024,3.2.1
+179,Google Play,4,Love the app! Please add integration with Spotify for music features. Would make it absolutely perfect.,SpotifyIntegration,8/21/2024,3.1.8
+180,App Store,1,File upload feature doesn't work at all. Can't attach documents or images. Critical functionality missing!,UploadBroken,8/18/2024,3.2.0
+181,Google Play,5,Brilliant app with outstanding customer service! Quick responses and helpful solutions to all issues.,BrilliantApp,8/22/2024,3.2.1
+182,App Store,2,Subscription auto-renewal is confusing. Charged without clear notification. Better transparency needed.,AutoRenewal,8/20/2024,3.1.9
+183,Google Play,3,App works fine but could use better customization options. More themes and layout choices would help.,MoreCustomization,8/19/2024,3.2.1
+184,App Store,4,Great app! Would love to see Siri integration for voice commands. That would be incredibly convenient.,SiriIntegration,8/21/2024,3.1.8
+185,Google Play,1,Multi-touch gestures don't work properly. Pinch to zoom and swipe navigation completely broken on tablet.,GesturesBroken,8/18/2024,3.2.0
+186,App Store,5,Exceptional app! Everything works flawlessly. Best app I've downloaded this year without question!,ExceptionalApp,8/22/2024,3.2.1
+187,Google Play,1,LOSE WEIGHT FAST! Amazing diet pills available now! Click my profile for special discount offer! Act now!,DietPillSpam,8/20/2024,3.1.9
+188,App Store,3,App is decent but takes too long to start up. Sometimes 30+ seconds just to launch. Needs optimization.,SlowStartup,8/19/2024,3.2.1
+189,Google Play,4,Excellent app! Please add support for split-screen mode on Android. Would improve multitasking significantly.,SplitScreen,8/21/2024,3.1.8
+190,App Store,2,Text input is very buggy. Cursor jumps around randomly while typing. Makes entering data very frustrating.,TextInputBugs,8/18/2024,3.2.0
+191,Google Play,5,"Perfect app for my needs! Intuitive design, reliable performance, and excellent value. Highly recommended!",PerfectForMe,8/22/2024,3.2.1
+192,App Store,1,Portrait mode photos are always rotated wrong. Images appear upside down or sideways. Very annoying bug!,RotationBug,8/20/2024,3.1.9
+193,Google Play,3,Good app but needs better accessibility features for visually impaired users. Screen reader support lacking.,AccessibilityNeeds,8/19/2024,3.2.1
+194,App Store,4,Love the app! Please add support for Apple Pencil on iPad. Would be perfect for drawing and annotations.,ApplePencil,8/21/2024,3.1.8
+195,Google Play,1,Network error constantly even with strong WiFi connection. Can't sync or backup data. App is unreliable.,NetworkError,8/18/2024,3.2.0
+196,App Store,5,Wonderful app! Great user experience and fantastic customer support. Everything works exactly as expected!,WonderfulApp,8/22/2024,3.2.1
+197,Google Play,2,zzxcvbnm 98765 poiuyt random characters spam review ignore this makes no sense whatsoever complete nonsense,RandomChars,8/20/2024,3.1.9
+198,App Store,3,App is okay but needs better integration with other apps. Sharing content is more difficult than it should be.,BetterIntegration,8/19/2024,3.2.1
+199,Google Play,4,Great app! Would be amazing with support for Android Auto. Perfect for navigation and hands-free use.,AndroidAuto,8/21/2024,3.1.8
+200,App Store,1,Complete waste of money! App doesn't work as advertised. Requesting refund but Apple won't help. Avoid!,WasteOfMoney,8/18/2024,3.2.0

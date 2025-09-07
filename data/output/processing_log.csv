@@ -1,0 +1,7 @@
+timestamp,agent,task,input,output,status
+9/7/2025 13:47,CSVReaderAgent,Reads 2 CSV files and merges them into 1 dataframe,NA,Dataframe containing total 200 feedback entries from both app store review and email,success
+9/7/2025 13:47,FeedbackClassifierAgent,Classify Feedback,"{'bug_threshold': 0.7, 'feature_threshold': 0.6}",Classification complete. Output saved to data/output/classifications_output.csv,success
+9/7/2025 13:47,BugAnalysisAgent,Analyze bug category of feedback. Extract technical details and steps to reproduce the bug.,Feedback Classifier Input with Filter on Bug as category,Found 61 bug entries,success
+9/7/2025 13:47,FeatureExtractorAgent,Analyse feature request category of feedback. Estimate user impact/demand for each feature request,Feedback Classifier Input with Filter on Feature Request as category,Extracted 64 feature requests,success
+9/7/2025 13:47,TicketCreatorAgent,Generate structured tickets for only the Bug and Feature Request category of feedback,Bug and feature dataframes,Generated 124 tickets,success
+9/7/2025 13:47,QualityCriticAgent,Review Tickets. Calculate the quality score and priority of the tickets.,Generated tickets,Reviewed and prioritized tickets,success

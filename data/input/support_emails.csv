@@ -1,0 +1,101 @@
+email_id,subject,body,sender_email,timestamp,priority
+1,App Crash Report,"Dear Support Team, I'm experiencing consistent crashes when attempting to open the reporting module. Device: iPhone 14 Pro, iOS 16.3.1. Steps to reproduce: 1) Open app 2) Navigate to Reports 3) Select any report - app immediately crashes. This is affecting my daily workflow. Please advise.",john.smith@techcorp.com,8/20/2024 9:15,High
+2,Feature Request: Dark Mode,Hi! Love your app but really missing a dark mode option. Would be great for evening use and battery life. Thanks for considering!,sarah.jones@gmail.com,8/19/2024 22:30,Medium
+3,Login Issue,Cannot login since yesterday. Keep getting 'Invalid credentials' but I'm sure my password is correct. Tried resetting password twice. Using Chrome browser on Windows 11. Help!,mike.wilson@yahoo.com,8/21/2024 14:22,High
+4,Data Loss Problem,"URGENT: Lost all my project data after the latest update. This is catastrophic for my business. Device: Samsung Galaxy S23, Android 13. The sync icon showed error yesterday and now everything is gone. Need immediate assistance.",lisa.chen@startup.io,8/22/2024 7:45,High
+5,Suggestion for Improvement,The notification system could be enhanced. Currently too many alerts for minor events. Consider categorizing notifications by importance level.,robert.taylor@enterprise.com,August 20 2024 16:30,Low
+6,App Crash Report,"App keeps freezing on the dashboard. Have to force quit every time. MacBook Pro M2, macOS Ventura 13.4. Happens specifically when loading large datasets.",emma.davis@consulting.net,8/21/2024 11:05,Medium
+7,Feature Request: Export Function,Would love to export reports to PDF format. Current Excel export is good but PDF would be more professional for client presentations.,alex.brown@marketing.co,8/19/2024 13:20,
+8,Login Issue,"Hey, can't get into my account. Says account is locked? I haven't done anything different. Please unlock ASAP.",tommy.jackson@student.edu,21/08/2024 20:15,Medium
+9,Bug Report: Calculator Error,"Found a calculation error in the financial module. When inputting values over $100,000, the system adds an extra digit. Critical for our accounting processes.",jennifer.white@finance.org,8/20/2024 10:30,High
+10,Feature Request: Mobile Widget,Any plans for iOS widgets? Would be super convenient to see key metrics on home screen without opening the app.,kevin.moore@freelance.com,8/22/2024 8:15,
+11,Data Sync Problem,Data not syncing between desktop and mobile versions. Desktop shows updated info but mobile is 2 days behind. Using latest versions on both platforms.,nancy.garcia@retail.com,8/21/2024 15:45,Medium
+12,App Performance Issue,"App is running extremely slow since last update. Takes 30+ seconds to load main screen. iPad Air 5th gen, iPadOS 16.5.1.",david.miller@photography.biz,August 22nd 2024 09:30 AM,Medium
+13,Feature Request: Collaboration Tools,Team collaboration features would be amazing. Something like shared workspaces or real-time editing capabilities.,maria.rodriguez@design.studio,8/20/2024 14:20,Low
+14,Critical Bug: Payment Processing,CRITICAL: Payment module is charging customers twice for single transactions. Multiple complaints received. Need immediate fix!,steve.anderson@ecommerce.com,8/22/2024 6:30,High
+15,UI Suggestion,The new interface is confusing. Too many clicks to reach basic functions. Consider bringing back the old sidebar design.,carol.thomas@logistics.co,8/19/2024 17:45,
+16,App Crash Report,"Consistent crashes when uploading images larger than 5MB. Google Pixel 7, Android 14. Error occurs during upload progress at approximately 80% completion.",brian.jackson@media.net,8/21/2024 12:15,High
+17,Feature Request: Keyboard Shortcuts,"Power users would benefit from keyboard shortcuts. Common actions like save (Ctrl+S), new item (Ctrl+N) would speed up workflow significantly.",patricia.lee@productivity.org,8/20/2024 11:40,Medium
+18,Login Problem,totally locked out! password reset link never arrives in email. checked spam folder too. using firefox on ubuntu 22.04.,sam.wilson@tech.startup,21st August 2024 19:20,High
+19,Data Export Issue,Export feature generating corrupted Excel files. Files won't open in Microsoft Excel or Google Sheets. Affects all report types.,diane.clark@analytics.com,8/22/2024 13:25,Medium
+20,Feature Request: API Access,Do you offer API access? Our development team needs to integrate your platform with our existing systems.,james.hall@software.dev,8/19/2024 16:10,
+21,Performance Bug,"Memory leak issue causing system slowdown after extended use. Windows 10 Pro, 16GB RAM. Problem starts after ~2 hours of continuous usage.",linda.martinez@research.edu,August 21 2024 10:15 AM,Medium
+22,Mobile App Crash,"App crashes every time I try to access settings menu. iPhone 13 mini, iOS 16.6. Tried reinstalling but issue persists.",richard.young@consulting.biz,8/20/2024 21:30,High
+23,Feature Enhancement,The search function needs improvement. Should support partial matches and fuzzy search. Current exact-match requirement is limiting.,karen.king@library.gov,8/22/2024 14:50,Low
+24,Critical Data Issue,Customer data showing incorrect information after migration. Names and emails mixed up between accounts. This is a GDPR nightmare!,paul.wright@privacy.co,8/21/2024 8:20,High
+25,UX Feedback,Love the app overall but the color scheme is hard on the eyes. High contrast mode or theme options would be appreciated.,helen.lopez@accessibility.org,8/20/2024 12:45,
+26,Sync Error,Files not syncing to cloud storage. Local changes made yesterday not visible on other devices. Using OneDrive integration.,george.hill@architecture.firm,8/22/2024 9:45,Medium
+27,Feature Request: Batch Operations,Need ability to perform bulk operations on multiple items. Currently have to process each item individually which is time-consuming.,betty.scott@operations.com,8/19/2024 15:35,Medium
+28,Connection Timeout,App keeps timing out when processing large reports. Network connection is stable. Other apps work fine. Timeout happens after exactly 60 seconds.,donald.green@manufacturing.inc,August 22 2024 11:20,High
+29,Mobile UI Bug,"Buttons overlapping on smaller screens. Samsung Galaxy A54, Android 13. Affects main navigation - some buttons are not clickable.",michelle.adams@mobile.test,8/21/2024 16:40,Medium
+30,Feature Suggestion,Auto-save functionality would prevent data loss. Currently have to remember to save manually which I often forget.,charles.baker@forgetful.me,8/20/2024 18:25,Low
+31,Authentication Error,Two-factor authentication not working. SMS codes never arrive. Tried multiple phone numbers. Using Verizon network.,susan.gonzalez@security.firm,21/08/2024 13:15,High
+32,Performance Request,Offline mode would be incredibly useful. Need to work on flights and in areas with poor connectivity.,joseph.nelson@travel.blog,8/22/2024 7:30,Medium
+33,Database Error,Getting SQL error messages when trying to generate monthly reports. Error code: ORA-00942. This started after yesterday's maintenance.,margaret.carter@enterprise.db,8/21/2024 9:55,High
+34,UI Polish,Minor visual glitch - progress bars showing incorrect percentages. Shows 110% completion on finished tasks. Chrome 116 on macOS.,christopher.mitchell@detail.oriented,August 20th 15:40,
+35,Feature Request: Templates,Pre-built templates for common use cases would save tons of time. Industry-specific templates would be even better.,dorothy.perez@template.lover,8/19/2024 11:25,Medium
+36,Critical System Error,System completely unresponsive during peak hours (2-4 PM EST). Multiple users affected. Server overload suspected.,daniel.roberts@peak.usage,8/22/2024 14:35,High
+37,Mobile Keyboard Issue,Virtual keyboard covers input fields on Android. Can't see what I'm typing. Happens on login and form screens.,lisa.phillips@android.user,8/21/2024 20:10,Medium
+38,Feature Enhancement,Integration with Slack would streamline our workflow. Notifications and quick actions through Slack commands.,mark.campbell@slack.fan,8/20/2024 9:50,Low
+39,Data Validation Bug,Form accepting invalid email formats. System should validate email addresses before submission. Causing issues in email campaigns.,sandra.parker@email.marketing,8/22/2024 12:40,Medium
+40,Accessibility Request,Screen reader compatibility needed. Current implementation doesn't work with JAWS or NVDA. Making app unusable for visually impaired users.,william.evans@accessibility.advocate,8/19/2024 14:15,High
+41,Backup Failure,Automated backup system failed. No backups created for past week. Manual backup option also not working.,barbara.turner@backup.paranoid,August 21 2024 17:25,High
+42,Feature Request: Multi-language,Spanish language support would open up our user base significantly. Currently only available in English.,antonio.torres@multilingual.co,8/20/2024 13:30,Medium
+43,Print Function Bug,Print preview showing incorrect layout. Printed documents have overlapping text and missing images. Affects all browsers.,deborah.collins@print.heavy,8/22/2024 10:20,Medium
+44,Mobile Navigation,"Navigation menu difficult to use on mobile. Icons too small, menu items too close together. Needs better touch targets.",kenneth.stewart@mobile.first,21st Aug 2024 16:55,
+45,Feature Request: Custom Fields,Ability to add custom fields to records would make the system more flexible for our specific needs.,donna.sanchez@custom.needs,8/19/2024 12:05,Low
+46,Session Timeout,Session expires too quickly. Getting logged out every 15 minutes which disrupts workflow. Need longer session duration.,jason.morris@long.sessions,8/21/2024 11:45,Medium
+47,Email Notification Bug,Not receiving email notifications for important updates. Email settings are configured correctly. Other emails arrive normally.,carol.rogers@notification.dependent,August 22 2024 08:35 AM,Medium
+48,Performance Optimization,"Dashboard takes forever to load with large datasets. Need better optimization for accounts with 10,000+ records.",gary.reed@big.data,8/20/2024 15:20,High
+49,Mobile Photo Upload,"Camera integration not working properly. Photos appear rotated incorrectly after upload. iPhone 14, iOS 16.4.1.",sharon.cook@photo.heavy,8/22/2024 19:30,Medium
+50,Feature Request: Filtering,Advanced filtering options needed. Current basic filters insufficient for complex data analysis requirements.,larry.bailey@data.analyst,8/21/2024 10:40,Medium
+51,Connection Error,Cannot connect to server during business hours. Works fine evenings and weekends. Possible server capacity issue.,ruby.rivera@business.hours,8/19/2024 9:20,High
+52,User Interface Bug,Dropdown menus not working in Safari browser. Options not selectable. Works fine in Chrome and Firefox.,wayne.cooper@safari.user,8/22/2024 14:15,Medium
+53,Feature Enhancement,Undo/Redo functionality essential for preventing accidental data changes. Currently no way to revert changes.,alice.richardson@mistake.maker,August 21st 11:30 AM,Medium
+54,File Upload Limit,5MB file size limit too restrictive. Need to upload larger documents for our use case. Competitors allow 50MB.,ralph.cox@large.files,8/20/2024 16:45,Low
+55,Mobile App Freeze,"App freezes when switching between portrait and landscape mode. Samsung Galaxy S22, Android 12. Requires force restart.",phyllis.ward@orientation.switcher,8/22/2024 13:50,Medium
+56,Feature Request: Webhooks,Webhook support needed for real-time integration with external systems. Current polling method too slow.,eugene.torres@real.time,21/08/2024 15:25,
+57,Data Import Error,CSV import failing with UTF-8 encoded files. Special characters causing import to abort. Excel import works fine.,janice.gray@csv.importer,8/19/2024 17:35,Medium
+58,Notification Spam,Too many push notifications. Need granular control over notification types. Currently all-or-nothing approach.,roy.james@notification.overload,8/21/2024 8:40,Low
+59,Critical Security Bug,XSS vulnerability discovered in comment section. Malicious scripts can be injected. Needs immediate patch!,gloria.watson@security.researcher,August 22 2024 06:15 AM,High
+60,Mobile Responsive Issue,"Layout broken on tablet devices. Text overlapping, buttons misaligned. iPad Pro 12.9, iPadOS 16.5.",jeremy.brooks@tablet.user,8/20/2024 12:25,Medium
+61,Feature Request: Bulk Edit,Mass edit functionality for updating multiple records simultaneously. Would save hours of manual work.,ann.kelly@bulk.editor,8/22/2024 11:40,Medium
+62,Login Redirect Bug,"After successful login, redirected to error page instead of dashboard. URL shows correct path but page content wrong.",harold.sanders@redirect.confused,8/19/2024 20:15,Medium
+63,Data Sorting Issue,Table sorting not working correctly for date columns. Sorting alphabetically instead of chronologically.,teresa.price@date.sorter,8/21/2024 9:30,Low
+64,Feature Enhancement,Dark theme looks great but needs accent color options. Current blue accents clash with our brand colors.,frank.bennett@brand.conscious,8/22/2024 15:45,
+65,Mobile Search Bug,Search function not working on mobile app. Keyboard appears but search doesn't execute. iOS and Android affected.,katherine.wood@mobile.searcher,August 21 2024 18:20,Medium
+66,Performance Issue,Page load times increased significantly after recent update. Average load time now 8-10 seconds vs previous 2-3 seconds.,douglas.barnes@performance.monitor,8/20/2024 10:15,High
+67,Feature Request: Tagging,Tagging system would help organize content better. Need ability to assign multiple tags per item.,marie.ross@tag.organizer,8/22/2024 16:30,Low
+68,Database Connection,Intermittent database connection errors during peak usage. Error message: 'Connection pool exhausted'.,sean.henderson@db.admin,21st August 14:45,High
+69,UI Accessibility,Color contrast insufficient for users with vision impairments. Fails WCAG AA standards. Need higher contrast theme.,joyce.coleman@accessibility.tester,8/19/2024 13:25,High
+70,Mobile Video Bug,Video playback not working on mobile devices. Shows loading spinner indefinitely. Desktop playback works fine.,tyler.jenkins@video.watcher,8/21/2024 19:45,Medium
+71,Feature Request: Scheduling,"Automated scheduling of reports would eliminate manual work. Need daily, weekly, monthly options.",norma.perry@report.scheduler,August 22nd 07:50 AM,Medium
+72,Form Validation,Client-side validation missing on several form fields. Server errors occurring for invalid inputs that should be caught earlier.,arthur.powell@form.validator,8/20/2024 11:55,Low
+73,Mobile Gesture Bug,Swipe gestures not working consistently. Sometimes requires multiple attempts. Affects main navigation on mobile.,judy.long@gesture.user,8/22/2024 17:20,Medium
+74,Feature Enhancement,Customizable dashboard widgets would improve user experience. Current fixed layout too restrictive.,howard.patterson@dashboard.customizer,8/21/2024 12:30,Medium
+75,Timeout Error,Request timeout when generating large reports. Need longer timeout or background processing for big datasets.,virginia.hughes@big.reports,8/19/2024 15:40,High
+76,Mobile Keyboard,Autocorrect interfering with technical terms and product codes. Need option to disable autocorrect for specific fields.,walter.flores@technical.typer,8/21/2024 14:25,Low
+77,Feature Request: Comments,Comment system for collaborative review of documents. Users need ability to leave feedback inline.,frances.washington@collaborative.reviewer,August 20 2024 09:40,Medium
+78,CSS Rendering Bug,Styling issues in Internet Explorer 11. Layout completely broken. Other browsers display correctly.,ernest.butler@ie11.user,8/22/2024 13:15,
+79,Data Integrity,Duplicate records appearing after data migration. Primary key constraints seem to be ignored.,marie.simmons@data.integrity,8/20/2024 16:20,High
+80,Mobile Offline,App doesn't work offline despite advertised offline capabilities. Gets stuck on loading screen without internet.,carl.foster@offline.worker,21/08/2024 11:10,Medium
+81,Feature Request: Theming,Custom CSS theme support for enterprise customers. Need to match company branding guidelines.,evelyn.gonzales@brand.matcher,8/19/2024 14:50,Low
+82,JavaScript Error,Console showing JavaScript errors on every page load. Functionality seems unaffected but errors are concerning.,adam.bryant@js.debugger,8/22/2024 10:35,Medium
+83,Mobile Battery,"App draining battery excessively. 30% drain in 2 hours of light usage. iPhone 12, iOS 16.3.",louise.alexander@battery.conscious,August 21st 16:15,High
+84,Feature Enhancement,Keyboard navigation for accessibility. Currently mouse-dependent. Screen reader users cannot navigate effectively.,timothy.russell@keyboard.navigator,8/20/2024 18:40,High
+85,File Corruption,Downloaded files occasionally corrupted. File size correct but content unreadable. Happens with PDF and DOC files.,beverly.griffin@file.downloader,8/22/2024 12:05,Medium
+86,Mobile Rotation,Screen rotation causes data loss in forms. Partially filled forms reset when device rotated.,samuel.diaz@form.filler,8/19/2024 21:30,Medium
+87,Feature Request: Voice,Voice input capability would be valuable for mobile users. Especially useful for field workers.,elizabeth.hayes@voice.user,8/21/2024 13:45,
+88,Memory Leak,Browser memory usage increases continuously during long sessions. Eventually causes browser to crash.,bruce.myers@memory.watcher,8/22/2024 9:20,Medium
+89,Mobile Touch,Touch targets too small on mobile interface. Difficult to tap buttons accurately. Need larger touch areas.,debra.ford@fat.fingers,August 20th 19:25,Low
+90,Feature Enhancement,Real-time collaboration like Google Docs. Multiple users editing simultaneously with live updates.,roger.hamilton@real.time.editor,8/21/2024 10:50,Medium
+91,Server Error,HTTP 500 errors when submitting large forms. Smaller forms work fine. Possible server-side memory issue.,anna.graham@form.submitter,8/19/2024 12:15,High
+92,Mobile Notification,Push notifications not working on Android 13. Notification permissions granted but no notifications received.,jose.sullivan@notification.missing,8/22/2024 15:30,Medium
+93,Feature Request: Integration,Zapier integration would connect your app to hundreds of other services. Would greatly expand functionality.,johnny.wallace@integration.enthusiast,21st Aug 17:40,Medium
+94,UI Layout Bug,Footer overlapping content on pages with little text. Z-index issue suspected. Affects readability.,julie.woods@layout.perfectionist,8/20/2024 14:35,Low
+95,Mobile Scrolling,Infinite scroll not working properly on mobile. New content doesn't load when reaching bottom of page.,dennis.kennedy@endless.scroller,August 22 2024 11:55 AM,Medium
+96,Feature Enhancement,Multi-factor authentication options beyond SMS. Support for authenticator apps and hardware keys needed.,kathryn.wells@security.advocate,8/21/2024 8:15,High
+97,Data Export Bug,CSV export includes HTML tags in text fields. Should export clean text without markup.,philip.lopez@clean.data,8/19/2024 16:45,Medium
+98,Mobile Camera,"Camera permission request fails silently on iOS. No error message, just doesn't work.",janice.hill@camera.user,8/22/2024 14:20,
+99,Feature Request: Automation,Workflow automation tools would eliminate repetitive tasks. Rule-based triggers for common actions.,gary.green@automation.lover,8/20/2024 13:10,Low
+100,System Maintenance,Scheduled maintenance window notifications needed. Users should know when system will be unavailable.,patricia.adams@maintenance.planner,8/21/2024 15:55,Medium

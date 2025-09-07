@@ -1,0 +1,125 @@
+ticket_number,ticket_type,description,steps_to_reproduce,platform_info,severity,priority,created_at,demand_level
+TCKT-0001,Bug,App crashes when I try to open the camera feature. Unusable since the last update. Please fix this ASAP!,Not provided,Unknown,High,High,2025-09-07 11:35:49,
+TCKT-0002,Bug,Can't login since update to version 3.2.1. Keep getting error message. Tried uninstalling and reinstalling but no luck.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0003,Bug,Works perfectly! Been using for 6 months and never had any issues. Highly recommend to everyone.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0004,Bug,Terrible customer service. Sent multiple emails about billing issues with no response. Avoid this app!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0005,Bug,Outstanding update! The bugs from previous version are all fixed. App runs smoothly now.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0006,Bug,Won't even open anymore after latest update. Just shows white screen then crashes. Completely broken!,Not provided,Unknown,High,High,2025-09-07 11:35:49,
+TCKT-0007,Bug,Excellent app with regular updates! Developer clearly cares about user feedback and fixing issues quickly.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0008,Bug,App crashes when trying to share content to other apps. Otherwise works fine for basic functionality.,Not provided,Unknown,High,High,2025-09-07 11:35:49,
+TCKT-0009,Bug,Amazing customer support! Had an issue and they resolved it within 2 hours. Fantastic service!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0010,Bug,Love the app! Only issue is that it doesn't work properly in landscape mode on iPad. Please fix.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0011,Bug,Font size too small and no way to increase it. Very hard to read on iPhone. Accessibility issue.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0012,Bug,Decent app but lacks tutorial or help documentation. Had to figure everything out through trial and error.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0013,Bug,Brilliant app with outstanding customer service! Quick responses and helpful solutions to all issues.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0014,Bug,Text input is very buggy. Cursor jumps around randomly while typing. Makes entering data very frustrating.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0015,Bug,Portrait mode photos are always rotated wrong. Images appear upside down or sideways. Very annoying bug!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0016,Bug,Network error constantly even with strong WiFi connection. Can't sync or backup data. App is unreliable.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0017,Bug,"Subject: App Crash Report | Body: Dear Support Team, I'm experiencing consistent crashes when attempting to open the reporting module. Device: iPhone 14 Pro, iOS 16.3.1. Steps to reproduce: 1) Open app 2) Navigate to Reports 3) Select any report - app immediately crashes. This is affecting my daily workflow. Please advise.",Steps mentioned,iOS,High,High,2025-09-07 11:35:49,
+TCKT-0018,Bug,Subject: Login Issue | Body: Cannot login since yesterday. Keep getting 'Invalid credentials' but I'm sure my password is correct. Tried resetting password twice. Using Chrome browser on Windows 11. Help!,Not provided,Windows,Low,Medium,2025-09-07 11:35:49,
+TCKT-0019,Bug,"Subject: Data Loss Problem | Body: URGENT: Lost all my project data after the latest update. This is catastrophic for my business. Device: Samsung Galaxy S23, Android 13. The sync icon showed error yesterday and now everything is gone. Need immediate assistance.",Not provided,Android,Medium,High,2025-09-07 11:35:49,
+TCKT-0020,Bug,"Subject: App Crash Report | Body: App keeps freezing on the dashboard. Have to force quit every time. MacBook Pro M2, macOS Ventura 13.4. Happens specifically when loading large datasets.",Not provided,Mac,High,High,2025-09-07 11:35:49,
+TCKT-0021,Bug,"Subject: Login Issue | Body: Hey, can't get into my account. Says account is locked? I haven't done anything different. Please unlock ASAP.",Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0022,Bug,"Subject: Bug Report: Calculator Error | Body: Found a calculation error in the financial module. When inputting values over $100,000, the system adds an extra digit. Critical for our accounting processes.",Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0023,Bug,Subject: Data Sync Problem | Body: Data not syncing between desktop and mobile versions. Desktop shows updated info but mobile is 2 days behind. Using latest versions on both platforms.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0024,Bug,"Subject: App Performance Issue | Body: App is running extremely slow since last update. Takes 30+ seconds to load main screen. iPad Air 5th gen, iPadOS 16.5.1.",Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0025,Bug,Subject: Critical Bug: Payment Processing | Body: CRITICAL: Payment module is charging customers twice for single transactions. Multiple complaints received. Need immediate fix!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0026,Bug,"Subject: App Crash Report | Body: Consistent crashes when uploading images larger than 5MB. Google Pixel 7, Android 14. Error occurs during upload progress at approximately 80% completion.",Not provided,Android,High,High,2025-09-07 11:35:49,
+TCKT-0027,Bug,Subject: Login Problem | Body: totally locked out! password reset link never arrives in email. checked spam folder too. using firefox on ubuntu 22.04.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0028,Bug,Subject: Data Export Issue | Body: Export feature generating corrupted Excel files. Files won't open in Microsoft Excel or Google Sheets. Affects all report types.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0029,Bug,"Subject: Performance Bug | Body: Memory leak issue causing system slowdown after extended use. Windows 10 Pro, 16GB RAM. Problem starts after ~2 hours of continuous usage.",Not provided,Windows,Low,Medium,2025-09-07 11:35:49,
+TCKT-0030,Bug,"Subject: Mobile App Crash | Body: App crashes every time I try to access settings menu. iPhone 13 mini, iOS 16.6. Tried reinstalling but issue persists.",Not provided,iOS,High,High,2025-09-07 11:35:49,
+TCKT-0031,Bug,Subject: Critical Data Issue | Body: Customer data showing incorrect information after migration. Names and emails mixed up between accounts. This is a GDPR nightmare!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0032,Bug,Subject: Sync Error | Body: Files not syncing to cloud storage. Local changes made yesterday not visible on other devices. Using OneDrive integration.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0033,Bug,"Subject: Mobile UI Bug | Body: Buttons overlapping on smaller screens. Samsung Galaxy A54, Android 13. Affects main navigation - some buttons are not clickable.",Not provided,Android,Low,Medium,2025-09-07 11:35:49,
+TCKT-0034,Bug,Subject: Authentication Error | Body: Two-factor authentication not working. SMS codes never arrive. Tried multiple phone numbers. Using Verizon network.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0035,Bug,Subject: Database Error | Body: Getting SQL error messages when trying to generate monthly reports. Error code: ORA-00942. This started after yesterday's maintenance.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0036,Bug,Subject: Critical System Error | Body: System completely unresponsive during peak hours (2-4 PM EST). Multiple users affected. Server overload suspected.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0037,Bug,Subject: Mobile Keyboard Issue | Body: Virtual keyboard covers input fields on Android. Can't see what I'm typing. Happens on login and form screens.,Not provided,Android,Low,Medium,2025-09-07 11:35:49,
+TCKT-0038,Bug,Subject: Data Validation Bug | Body: Form accepting invalid email formats. System should validate email addresses before submission. Causing issues in email campaigns.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0039,Bug,Subject: Print Function Bug | Body: Print preview showing incorrect layout. Printed documents have overlapping text and missing images. Affects all browsers.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0040,Bug,Subject: Email Notification Bug | Body: Not receiving email notifications for important updates. Email settings are configured correctly. Other emails arrive normally.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0041,Bug,Subject: Connection Error | Body: Cannot connect to server during business hours. Works fine evenings and weekends. Possible server capacity issue.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0042,Bug,Subject: User Interface Bug | Body: Dropdown menus not working in Safari browser. Options not selectable. Works fine in Chrome and Firefox.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0043,Bug,Subject: Data Import Error | Body: CSV import failing with UTF-8 encoded files. Special characters causing import to abort. Excel import works fine.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0044,Bug,Subject: Critical Security Bug | Body: XSS vulnerability discovered in comment section. Malicious scripts can be injected. Needs immediate patch!,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0045,Bug,"Subject: Mobile Responsive Issue | Body: Layout broken on tablet devices. Text overlapping, buttons misaligned. iPad Pro 12.9, iPadOS 16.5.",Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0046,Bug,"Subject: Login Redirect Bug | Body: After successful login, redirected to error page instead of dashboard. URL shows correct path but page content wrong.",Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0047,Bug,Subject: Data Sorting Issue | Body: Table sorting not working correctly for date columns. Sorting alphabetically instead of chronologically.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0048,Bug,Subject: Mobile Search Bug | Body: Search function not working on mobile app. Keyboard appears but search doesn't execute. iOS and Android affected.,Not provided,Android,Low,Medium,2025-09-07 11:35:49,
+TCKT-0049,Bug,Subject: Performance Issue | Body: Page load times increased significantly after recent update. Average load time now 8-10 seconds vs previous 2-3 seconds.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0050,Bug,Subject: Database Connection | Body: Intermittent database connection errors during peak usage. Error message: 'Connection pool exhausted'.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0051,Bug,Subject: Mobile Video Bug | Body: Video playback not working on mobile devices. Shows loading spinner indefinitely. Desktop playback works fine.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0052,Bug,Subject: Form Validation | Body: Client-side validation missing on several form fields. Server errors occurring for invalid inputs that should be caught earlier.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0053,Bug,Subject: Mobile Gesture Bug | Body: Swipe gestures not working consistently. Sometimes requires multiple attempts. Affects main navigation on mobile.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0054,Bug,Subject: Timeout Error | Body: Request timeout when generating large reports. Need longer timeout or background processing for big datasets.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0055,Bug,Subject: CSS Rendering Bug | Body: Styling issues in Internet Explorer 11. Layout completely broken. Other browsers display correctly.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0056,Bug,Subject: JavaScript Error | Body: Console showing JavaScript errors on every page load. Functionality seems unaffected but errors are concerning.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0057,Bug,Subject: Memory Leak | Body: Browser memory usage increases continuously during long sessions. Eventually causes browser to crash.,Not provided,Unknown,High,High,2025-09-07 11:35:49,
+TCKT-0058,Bug,Subject: Server Error | Body: HTTP 500 errors when submitting large forms. Smaller forms work fine. Possible server-side memory issue.,Not provided,Unknown,Medium,High,2025-09-07 11:35:49,
+TCKT-0059,Bug,Subject: UI Layout Bug | Body: Footer overlapping content on pages with little text. Z-index issue suspected. Affects readability.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0060,Bug,Subject: Data Export Bug | Body: CSV export includes HTML tags in text fields. Should export clean text without markup.,Not provided,Unknown,Low,Medium,2025-09-07 11:35:49,
+TCKT-0061,Bug,"Subject: Mobile Camera | Body: Camera permission request fails silently on iOS. No error message, just doesn't work.",Not provided,iOS,Medium,High,2025-09-07 11:35:49,
+TCKT-0062,Feature Request,Would love to see dark mode added in future updates. Otherwise great app with solid functionality.,,,,High,2025-09-07 11:35:49,High
+TCKT-0063,Feature Request,App is extremely slow on my Samsung Galaxy S22. Takes forever to load basic features. Needs optimization.,,,,High,2025-09-07 11:35:49,High
+TCKT-0064,Feature Request,Please add widget support for iOS! Would make the app much more convenient for quick access to key features.,,,,High,2025-09-07 11:35:49,High
+TCKT-0065,Feature Request,Love the new feature that was added in the latest update! Makes my workflow so much more efficient.,,,,High,2025-09-07 11:35:49,High
+TCKT-0066,Feature Request,SCAM ALERT! This app charged me twice for premium subscription. Money gone from account but no premium features unlocked.,,,,High,2025-09-07 11:35:49,High
+TCKT-0067,Feature Request,Perfect app for my business needs! Customer support is also very responsive and helpful.,,,,High,2025-09-07 11:35:49,High
+TCKT-0068,Feature Request,Love the app but please add Face ID support! Having to type password every time is inconvenient.,,,,High,2025-09-07 11:35:49,High
+TCKT-0069,Feature Request,This app changed my life! So well designed and feature-rich. Worth every penny of the subscription!,,,,High,2025-09-07 11:35:49,High
+TCKT-0070,Feature Request,Please add Apple Watch integration! Would be perfect for quick notifications and basic controls.,,,,High,2025-09-07 11:35:49,High
+TCKT-0071,Feature Request,Love the new theme options! Please add more color schemes and customization features in future updates.,,,,High,2025-09-07 11:35:49,High
+TCKT-0072,Feature Request,"Perfect for what I need! Simple, clean interface with all essential features. No unnecessary bloat.",,,,High,2025-09-07 11:35:49,High
+TCKT-0073,Feature Request,Great app! Would love to see collaboration features for team projects. That would make it perfect.,,,,High,2025-09-07 11:35:49,High
+TCKT-0074,Feature Request,Love the new feature! Works exactly as advertised and makes my daily routine so much easier.,,,,High,2025-09-07 11:35:49,High
+TCKT-0075,Feature Request,Please add backup to Google Drive! Currently only supports Dropbox which I don't use.,,,,High,2025-09-07 11:35:49,High
+TCKT-0076,Feature Request,Great app! Please add voice commands for hands-free operation. Would be very useful while driving.,,,,High,2025-09-07 11:35:49,High
+TCKT-0077,Feature Request,Outstanding app with excellent features! Regular updates show the developers really care about users.,,,,High,2025-09-07 11:35:49,High
+TCKT-0078,Feature Request,Love the app! Would be perfect with support for external keyboards and mouse on iPad.,,,,High,2025-09-07 11:35:49,High
+TCKT-0079,Feature Request,Camera integration completely broken. Can't take photos or scan documents. Main feature doesn't work!,,,,High,2025-09-07 11:35:49,High
+TCKT-0080,Feature Request,Fantastic app! User-friendly interface and powerful features. Exactly what I was looking for!,,,,High,2025-09-07 11:35:49,High
+TCKT-0081,Feature Request,Great app! Please add widgets for Android home screen. Quick access would improve user experience.,,,,High,2025-09-07 11:35:49,High
+TCKT-0082,Feature Request,Excellent app! Only missing feature is ability to print directly from the app. Would complete the package.,,,,High,2025-09-07 11:35:49,High
+TCKT-0083,Feature Request,"Love this app so much! Perfect design, great features, excellent performance. Couldn't ask for more!",,,,High,2025-09-07 11:35:49,High
+TCKT-0084,Feature Request,Good app but needs better customer support. Live chat would be much better than email-only support.,,,,High,2025-09-07 11:35:49,High
+TCKT-0085,Feature Request,Love the app! Please add integration with Spotify for music features. Would make it absolutely perfect.,,,,High,2025-09-07 11:35:49,High
+TCKT-0086,Feature Request,File upload feature doesn't work at all. Can't attach documents or images. Critical functionality missing!,,,,High,2025-09-07 11:35:49,High
+TCKT-0087,Feature Request,Excellent app! Please add support for split-screen mode on Android. Would improve multitasking significantly.,,,,High,2025-09-07 11:35:49,High
+TCKT-0088,Feature Request,Good app but needs better accessibility features for visually impaired users. Screen reader support lacking.,,,,High,2025-09-07 11:35:49,High
+TCKT-0089,Feature Request,Love the app! Please add support for Apple Pencil on iPad. Would be perfect for drawing and annotations.,,,,High,2025-09-07 11:35:49,High
+TCKT-0090,Feature Request,Wonderful app! Great user experience and fantastic customer support. Everything works exactly as expected!,,,,High,2025-09-07 11:35:49,High
+TCKT-0091,Feature Request,Great app! Would be amazing with support for Android Auto. Perfect for navigation and hands-free use.,,,,High,2025-09-07 11:35:49,High
+TCKT-0092,Feature Request,Complete waste of money! App doesn't work as advertised. Requesting refund but Apple won't help. Avoid!,,,,High,2025-09-07 11:35:49,High
+TCKT-0093,Feature Request,Subject: Feature Request: Dark Mode | Body: Hi! Love your app but really missing a dark mode option. Would be great for evening use and battery life. Thanks for considering!,,,,High,2025-09-07 11:35:49,High
+TCKT-0094,Feature Request,Subject: Suggestion for Improvement | Body: The notification system could be enhanced. Currently too many alerts for minor events. Consider categorizing notifications by importance level.,,,,High,2025-09-07 11:35:49,High
+TCKT-0095,Feature Request,Subject: Feature Request: Export Function | Body: Would love to export reports to PDF format. Current Excel export is good but PDF would be more professional for client presentations.,,,,High,2025-09-07 11:35:49,High
+TCKT-0096,Feature Request,Subject: Feature Request: Mobile Widget | Body: Any plans for iOS widgets? Would be super convenient to see key metrics on home screen without opening the app.,,,,High,2025-09-07 11:35:49,High
+TCKT-0097,Feature Request,Subject: Feature Request: Collaboration Tools | Body: Team collaboration features would be amazing. Something like shared workspaces or real-time editing capabilities.,,,,High,2025-09-07 11:35:49,High
+TCKT-0098,Feature Request,"Subject: Feature Request: Keyboard Shortcuts | Body: Power users would benefit from keyboard shortcuts. Common actions like save (Ctrl+S), new item (Ctrl+N) would speed up workflow significantly.",,,,High,2025-09-07 11:35:49,High
+TCKT-0099,Feature Request,Subject: Feature Request: API Access | Body: Do you offer API access? Our development team needs to integrate your platform with our existing systems.,,,,High,2025-09-07 11:35:49,High
+TCKT-0100,Feature Request,Subject: Feature Enhancement | Body: The search function needs improvement. Should support partial matches and fuzzy search. Current exact-match requirement is limiting.,,,,High,2025-09-07 11:35:49,High
+TCKT-0101,Feature Request,Subject: Feature Request: Batch Operations | Body: Need ability to perform bulk operations on multiple items. Currently have to process each item individually which is time-consuming.,,,,High,2025-09-07 11:35:49,High
+TCKT-0102,Feature Request,Subject: Feature Suggestion | Body: Auto-save functionality would prevent data loss. Currently have to remember to save manually which I often forget.,,,,High,2025-09-07 11:35:49,High
+TCKT-0103,Feature Request,Subject: Performance Request | Body: Offline mode would be incredibly useful. Need to work on flights and in areas with poor connectivity.,,,,High,2025-09-07 11:35:49,High
+TCKT-0104,Feature Request,Subject: Feature Request: Templates | Body: Pre-built templates for common use cases would save tons of time. Industry-specific templates would be even better.,,,,High,2025-09-07 11:35:49,High
+TCKT-0105,Feature Request,Subject: Feature Enhancement | Body: Integration with Slack would streamline our workflow. Notifications and quick actions through Slack commands.,,,,High,2025-09-07 11:35:49,High
+TCKT-0106,Feature Request,Subject: Accessibility Request | Body: Screen reader compatibility needed. Current implementation doesn't work with JAWS or NVDA. Making app unusable for visually impaired users.,,,,High,2025-09-07 11:35:49,High
+TCKT-0107,Feature Request,Subject: Feature Request: Multi-language | Body: Spanish language support would open up our user base significantly. Currently only available in English.,,,,High,2025-09-07 11:35:49,High
+TCKT-0108,Feature Request,Subject: Feature Request: Custom Fields | Body: Ability to add custom fields to records would make the system more flexible for our specific needs.,,,,High,2025-09-07 11:35:49,High
+TCKT-0109,Feature Request,Subject: Feature Request: Filtering | Body: Advanced filtering options needed. Current basic filters insufficient for complex data analysis requirements.,,,,High,2025-09-07 11:35:49,High
+TCKT-0110,Feature Request,Subject: Feature Enhancement | Body: Undo/Redo functionality essential for preventing accidental data changes. Currently no way to revert changes.,,,,High,2025-09-07 11:35:49,High
+TCKT-0111,Feature Request,Subject: Feature Request: Webhooks | Body: Webhook support needed for real-time integration with external systems. Current polling method too slow.,,,,High,2025-09-07 11:35:49,High
+TCKT-0112,Feature Request,Subject: Feature Request: Bulk Edit | Body: Mass edit functionality for updating multiple records simultaneously. Would save hours of manual work.,,,,High,2025-09-07 11:35:49,High
+TCKT-0113,Feature Request,Subject: Feature Enhancement | Body: Dark theme looks great but needs accent color options. Current blue accents clash with our brand colors.,,,,High,2025-09-07 11:35:49,High
+TCKT-0114,Feature Request,Subject: Feature Request: Tagging | Body: Tagging system would help organize content better. Need ability to assign multiple tags per item.,,,,High,2025-09-07 11:35:49,High
+TCKT-0115,Feature Request,"Subject: Feature Request: Scheduling | Body: Automated scheduling of reports would eliminate manual work. Need daily, weekly, monthly options.",,,,High,2025-09-07 11:35:49,High
+TCKT-0116,Feature Request,Subject: Feature Enhancement | Body: Customizable dashboard widgets would improve user experience. Current fixed layout too restrictive.,,,,High,2025-09-07 11:35:49,High
+TCKT-0117,Feature Request,Subject: Feature Request: Comments | Body: Comment system for collaborative review of documents. Users need ability to leave feedback inline.,,,,High,2025-09-07 11:35:49,High
+TCKT-0118,Feature Request,Subject: Feature Request: Theming | Body: Custom CSS theme support for enterprise customers. Need to match company branding guidelines.,,,,High,2025-09-07 11:35:49,High
+TCKT-0119,Feature Request,Subject: Feature Enhancement | Body: Keyboard navigation for accessibility. Currently mouse-dependent. Screen reader users cannot navigate effectively.,,,,High,2025-09-07 11:35:49,High
+TCKT-0120,Feature Request,Subject: Feature Request: Voice | Body: Voice input capability would be valuable for mobile users. Especially useful for field workers.,,,,High,2025-09-07 11:35:49,High
+TCKT-0121,Feature Request,Subject: Feature Enhancement | Body: Real-time collaboration like Google Docs. Multiple users editing simultaneously with live updates.,,,,High,2025-09-07 11:35:49,High
+TCKT-0122,Feature Request,Subject: Feature Request: Integration | Body: Zapier integration would connect your app to hundreds of other services. Would greatly expand functionality.,,,,High,2025-09-07 11:35:49,High
+TCKT-0123,Feature Request,Subject: Feature Enhancement | Body: Multi-factor authentication options beyond SMS. Support for authenticator apps and hardware keys needed.,,,,High,2025-09-07 11:35:49,High
+TCKT-0124,Feature Request,Subject: Feature Request: Automation | Body: Workflow automation tools would eliminate repetitive tasks. Rule-based triggers for common actions.,,,,High,2025-09-07 11:35:49,High

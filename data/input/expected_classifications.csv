@@ -1,0 +1,201 @@
+source_id,source_type,category,priority,technical_details,suggested_title
+1,support_email,Bug,High,"Device: iPhone 14 Pro, iOS 16.3.1. Steps: 1) Open app 2) Navigate to Reports 3) Select any report - app crashes",App Crashes When Opening Reports Module on iOS
+2,support_email,Feature Request,Medium,N/A,Add Dark Mode Support
+3,support_email,Bug,High,Browser: Chrome on Windows 11. Error: Invalid credentials despite correct password,Login Authentication Failure After Password Reset
+4,support_email,Bug,High,"Device: Samsung Galaxy S23, Android 13. Sync error occurred, all project data missing",Critical Data Loss After App Update - Recovery Needed
+5,support_email,Feature Request,Low,N/A,Implement Notification Categorization by Importance
+6,support_email,Bug,Medium,"Device: MacBook Pro M2, macOS Ventura 13.4. Freezes when loading large datasets",Dashboard Freezing with Large Dataset Loads on macOS
+7,support_email,Feature Request,Medium,N/A,Add PDF Export Functionality for Reports
+8,support_email,Bug,Medium,"Account locked without cause, user unable to access system",Account Lockout Issue - User Access Restored
+9,support_email,Bug,High,"Financial module calculation error for values over $100,000",Critical Calculation Error in Financial Module
+10,support_email,Feature Request,Medium,N/A,Develop iOS Widget for Key Metrics Display
+11,support_email,Bug,Medium,Data not syncing between desktop and mobile platforms,Cross-Platform Data Synchronization Failure
+12,support_email,Bug,Medium,"Device: iPad Air 5th gen, iPadOS 16.5.1. 30+ second load times after update",Performance Degradation After Latest Update
+13,support_email,Feature Request,Low,N/A,Add Team Collaboration and Real-Time Editing Features
+14,support_email,Bug,Critical,Payment module charging customers twice for single transactions,Critical Payment Processing Bug - Double Charging
+15,support_email,Complaint,Medium,N/A,User Interface Redesign Feedback - Accessibility Concerns
+16,support_email,Bug,High,"Device: Google Pixel 7, Android 14. Crashes at 80% during image upload (5MB+)",Image Upload Crashes for Files Over 5MB
+17,support_email,Feature Request,Medium,N/A,Implement Keyboard Shortcuts for Power Users
+18,support_email,Bug,High,Browser: Firefox on Ubuntu 22.04. Password reset emails not delivered,Password Reset Email Delivery Failure
+19,support_email,Bug,Medium,"Excel export generates corrupted files, won't open in Microsoft Excel",Data Export Corruption Issue - Excel Files
+20,support_email,Feature Request,Medium,N/A,Provide API Access for System Integration
+21,support_email,Bug,Medium,"Windows 10 Pro, 16GB RAM. Memory leak after 2+ hours of use",Memory Leak Causing System Performance Degradation
+22,support_email,Bug,High,"Device: iPhone 13 mini, iOS 16.6. Settings menu crashes app",Settings Menu Access Crash on iOS
+23,support_email,Feature Request,Low,N/A,Enhance Search Functionality with Fuzzy Matching
+24,support_email,Bug,High,Customer data mixed up after migration - GDPR compliance issue,Critical Data Integrity Issue Post-Migration
+25,support_email,Complaint,Medium,N/A,High Contrast Display Option Request
+26,support_email,Bug,Medium,"OneDrive sync failure, local changes not syncing to cloud",Cloud Storage Synchronization Failure - OneDrive
+27,support_email,Feature Request,Medium,N/A,Add Bulk Operations Functionality
+28,support_email,Bug,High,Large report processing timeout after exactly 60 seconds,Report Processing Timeout Issue
+29,support_email,Bug,Medium,"Device: Samsung Galaxy A54, Android 13. Button overlap on smaller screens",Mobile UI Layout Issues on Small Screens
+30,support_email,Feature Request,Low,N/A,Implement Auto-Save Functionality
+31,support_email,Bug,High,Two-factor authentication SMS codes not delivered,2FA SMS Delivery Failure
+32,support_email,Feature Request,Medium,N/A,Add Offline Mode Support
+33,support_email,Bug,High,SQL error ORA-00942 when generating monthly reports,Database Error in Monthly Report Generation
+34,support_email,Bug,Low,Progress bars showing 110% completion in Chrome on macOS,Progress Bar Display Bug - Incorrect Percentages
+35,support_email,Feature Request,Medium,N/A,Create Industry-Specific Report Templates
+36,support_email,Bug,Critical,System unresponsive during peak hours (2-4 PM EST),System Performance Failure During Peak Hours
+37,support_email,Bug,Medium,Device: Android. Virtual keyboard covers input fields,Android Virtual Keyboard Overlay Issue
+38,support_email,Feature Request,Low,N/A,Add Slack Integration for Workflow Automation
+39,support_email,Bug,Medium,"Form accepting invalid email formats, causing campaign issues",Email Validation Bug in Form Submission
+40,support_email,Feature Request,High,N/A,Implement Screen Reader Compatibility (WCAG Compliance)
+41,support_email,Bug,High,Automated backup system failed for past week,Backup System Failure - Data Protection Risk
+42,support_email,Feature Request,Medium,N/A,Add Spanish Language Support
+43,support_email,Bug,Medium,"Print preview incorrect layout, overlapping text and missing images",Print Function Layout and Formatting Issues
+44,support_email,Complaint,Medium,N/A,Mobile Navigation UX Improvements Needed
+45,support_email,Feature Request,Low,N/A,Add Custom Fields Support for Records
+46,support_email,Bug,Medium,"Session expires every 15 minutes, disrupting workflow",Session Timeout Too Aggressive - User Experience Impact
+47,support_email,Bug,Medium,Email notifications not received despite correct settings,Email Notification Delivery Failure
+48,support_email,Bug,High,"Dashboard slow loading with 10,000+ records",Performance Optimization Needed for Large Datasets
+49,support_email,Bug,Medium,"Device: iPhone 14, iOS 16.4.1. Photos upload with incorrect rotation",Photo Upload Rotation Issue on iOS
+50,support_email,Feature Request,Medium,N/A,Implement Advanced Filtering and Search Options
+51,support_email,Bug,High,Server connection fails during business hours only,Business Hours Server Connectivity Issues
+52,support_email,Bug,Medium,Safari browser dropdown menus not functional,Safari Browser Compatibility - Dropdown Menus
+53,support_email,Feature Request,Medium,N/A,Add Undo/Redo Functionality
+54,support_email,Complaint,Low,N/A,Increase File Upload Size Limit (Currently 5MB)
+55,support_email,Bug,Medium,"Device: Samsung Galaxy S22, Android 12. App freezes during orientation change",Screen Orientation Change Causes App Freeze
+56,support_email,Feature Request,Medium,N/A,Implement Webhook Support for Real-Time Integration
+57,support_email,Bug,Medium,CSV import fails with UTF-8 encoded files containing special characters,UTF-8 CSV Import Processing Error
+58,support_email,Complaint,Low,N/A,Reduce Push Notification Frequency - User Control
+59,support_email,Bug,Critical,XSS vulnerability in comment section allows script injection,Critical Security Vulnerability - XSS in Comments
+60,support_email,Bug,Medium,"Device: iPad Pro 12.9, iPadOS 16.5. Layout broken on tablets",Tablet Layout Responsiveness Issues
+61,support_email,Feature Request,Medium,N/A,Add Bulk Edit Functionality for Multiple Records
+62,support_email,Bug,Medium,Successful login redirects to error page instead of dashboard,Login Redirect Logic Error
+63,support_email,Bug,Low,Date column sorting alphabetically instead of chronologically,Table Sorting Logic Error for Date Columns
+64,support_email,Feature Request,Low,N/A,Add Accent Color Options for Dark Theme
+65,support_email,Bug,Medium,Mobile search function non-functional on iOS and Android,Mobile Search Feature Not Working
+66,support_email,Bug,High,Page load times increased from 2-3s to 8-10s after update,Significant Performance Regression After Update
+67,support_email,Feature Request,Low,N/A,Implement Content Tagging System
+68,support_email,Bug,High,Database connection errors during peak usage - connection pool exhausted,Database Connection Pool Exhaustion
+69,support_email,Bug,High,Color contrast fails WCAG AA standards,Accessibility Compliance Issue - Color Contrast
+70,support_email,Bug,Medium,"Mobile video playback not working, infinite loading spinner",Mobile Video Playback Failure
+71,support_email,Feature Request,Medium,N/A,Add Automated Report Scheduling
+72,support_email,Bug,Low,"Client-side form validation missing, server errors for invalid inputs",Missing Client-Side Form Validation
+73,support_email,Bug,Medium,Swipe gestures inconsistent on mobile navigation,Mobile Gesture Navigation Reliability Issues
+74,support_email,Feature Request,Medium,N/A,Add Customizable Dashboard Widget Support
+75,support_email,Bug,High,Large report generation request timeout,Report Generation Timeout for Large Datasets
+76,support_email,Bug,Low,Autocorrect interfering with technical terms and product codes,Autocorrect Interference in Technical Input Fields
+77,support_email,Feature Request,Medium,N/A,Add Inline Comment System for Document Review
+78,support_email,Bug,Medium,Internet Explorer 11 styling and layout completely broken,IE11 Browser Compatibility Issues
+79,support_email,Bug,High,Duplicate records appearing after data migration,Data Migration Integrity Issue - Duplicate Records
+80,support_email,Bug,Medium,"Offline functionality not working, app requires internet connection",Offline Mode Not Functioning as Advertised
+81,support_email,Feature Request,Low,N/A,Add Custom CSS Theme Support for Enterprise
+82,support_email,Bug,Medium,JavaScript errors on every page load in console,JavaScript Console Errors on All Pages
+83,support_email,Bug,High,"Device: iPhone 12, iOS 16.3. Excessive battery drain (30% in 2 hours)",iOS App Causing Excessive Battery Drain
+84,support_email,Feature Request,High,N/A,Implement Keyboard Navigation for Accessibility
+85,support_email,Bug,Medium,Downloaded PDF and DOC files occasionally corrupted,File Download Corruption Issue
+86,support_email,Bug,Medium,Screen rotation causes form data loss,Mobile Form Data Loss During Orientation Change
+87,support_email,Feature Request,Medium,N/A,Add Voice Input Capability for Mobile Users
+88,support_email,Bug,Medium,"Browser memory usage increases continuously, eventual crash",Browser Memory Leak During Extended Sessions
+89,support_email,Complaint,Low,N/A,Increase Mobile Touch Target Sizes
+90,support_email,Feature Request,Medium,N/A,Add Real-Time Collaborative Editing
+91,support_email,Bug,High,HTTP 500 errors when submitting large forms,Large Form Submission Server Error
+92,support_email,Bug,Medium,Device: Android 13. Push notifications not received despite permissions,Android Push Notification Delivery Failure
+93,support_email,Feature Request,Medium,N/A,Add Zapier Integration for Workflow Automation
+94,support_email,Bug,Low,Footer overlapping page content on short pages,UI Layout Bug - Footer Content Overlap
+95,support_email,Bug,Medium,Mobile infinite scroll not loading new content,Mobile Infinite Scroll Functionality Broken
+96,support_email,Feature Request,High,N/A,Implement Multi-Factor Authentication Options
+97,support_email,Bug,Medium,CSV export includes HTML tags instead of clean text,CSV Export Data Formatting Issue
+98,support_email,Bug,Medium,Device: iOS. Camera permission request fails silently,iOS Camera Permission Request Failure
+99,support_email,Feature Request,Low,N/A,Add Workflow Automation and Rule-Based Triggers
+100,support_email,Feature Request,Medium,N/A,Add Scheduled Maintenance Notification System
+101,app_review,Bug,High,Device: Not specified. App crashes when accessing camera feature after update.,App Crashes on Camera Feature Access
+102,app_review,Praise,Low,N/A,Positive User Feedback - Interface and Performance
+103,app_review,Bug,High,Version 3.2.1 login failure with error messages,Login System Failure After Version 3.2.1 Update
+104,app_review,Feature Request,Medium,N/A,Add Dark Mode Support to Mobile App
+105,app_review,Bug,High,Data synchronization failure causing progress and settings loss,Critical Data Sync Failure - User Data Loss
+106,app_review,Praise,Low,N/A,Positive Feedback - App Stability and Reliability
+107,app_review,Complaint,Medium,N/A,Subscription Pricing Model Feedback
+108,app_review,Complaint,Medium,N/A,Customer Service Response Time Issues
+109,app_review,Bug,High,Device: Samsung Galaxy S22. Performance issues and slow loading,Android Performance Optimization Needed
+110,app_review,Feature Request,Medium,N/A,Add iOS Widget Support
+111,app_review,Praise,Low,N/A,Positive Feedback - New Feature Implementation
+112,app_review,Complaint,High,Double charging for premium subscription without feature access,Premium Subscription Billing Issue
+113,app_review,Feature Request,Medium,N/A,Add Bulk Operations Functionality
+114,app_review,Bug,High,Device: iPhone. Excessive battery drain (40% per hour),iOS Battery Optimization Issue
+115,app_review,Feature Request,Medium,N/A,Improve New User Onboarding Experience
+116,app_review,Praise,Low,N/A,Positive Feedback - Bug Fixes and Performance
+117,app_review,Bug,Critical,App won't launch after update - white screen then crash,Critical App Launch Failure After Update
+118,app_review,Complaint,Medium,N/A,Notification Settings and Alert Frequency
+119,app_review,Feature Request,Medium,N/A,Add Google Calendar Integration
+120,app_review,Complaint,Medium,N/A,User Interface Design and Navigation Improvements
+121,app_review,Praise,Low,N/A,Positive Business User Feedback
+122,app_review,Spam,Low,Promotional content unrelated to app functionality,Spam Review - Promotional Content
+123,app_review,Complaint,Medium,N/A,Premium Subscription Pricing Concerns
+124,app_review,Feature Request,Medium,N/A,Add Face ID Authentication Support
+125,app_review,Bug,High,Random data loss occurring multiple times,Critical Data Reliability Issue
+126,app_review,Praise,Low,N/A,Positive User Experience Feedback
+127,app_review,Bug,Medium,Search functionality not returning expected results,Search Feature Not Working Properly
+128,app_review,Feature Request,Medium,N/A,Improve Offline Mode Data Synchronization
+129,app_review,Spam,Low,Random characters and nonsensical content,Spam Review - Random Content
+130,app_review,Feature Request,Medium,N/A,Add Multiple Export Format Options
+131,app_review,Praise,Low,N/A,Positive Feedback - Regular Updates and Support
+132,app_review,Bug,Critical,Sync process deleted user photos without warning,Critical Data Loss - Photo Deletion During Sync
+133,app_review,Bug,Medium,Login screen freezing requiring app restart,Login Screen Freeze Issue
+134,app_review,Feature Request,Medium,N/A,Add Apple Watch Integration
+135,app_review,Bug,Medium,Content sharing to other apps causing crashes,Share Function Compatibility Issues
+136,app_review,Praise,Low,N/A,Positive Customer Support Experience
+137,app_review,Spam,Low,Promotional content for unrelated services,Spam Review - Unrelated Service Promotion
+138,app_review,Bug,Medium,App consuming 2GB storage space for basic functionality,Storage Usage Optimization Needed
+139,app_review,Feature Request,Medium,N/A,Add More Theme Options and Color Schemes
+140,app_review,Complaint,High,"Unable to cancel subscription, recurring charges continue",Subscription Cancellation Process Issue
+141,app_review,Praise,Low,N/A,Positive Feedback - Clean Interface and Essential Features
+142,app_review,Feature Request,Medium,N/A,Add iPad Keyboard Shortcuts Support
+143,app_review,Bug,High,Audio functionality completely non-functional,Audio System Complete Failure
+144,app_review,Feature Request,Medium,N/A,Add Team Collaboration Features
+145,app_review,Complaint,Medium,N/A,Unwanted Advertisements in Premium Version
+146,app_review,Praise,Low,N/A,Positive Feedback - New Feature Functionality
+147,app_review,Spam,Low,Promotional content for unrelated lottery system,Spam Review - Lottery Scam Content
+148,app_review,Complaint,Medium,N/A,Customer Service Response Time Issues
+149,app_review,Feature Request,Medium,N/A,Add Google Drive Backup Integration
+150,app_review,Bug,Critical,App randomly deleting itself and all user data,Critical App Self-Deletion Issue
+151,app_review,Praise,Low,N/A,Positive User Experience - Interface and Performance
+152,app_review,Bug,Medium,Video playback functionality not working,Video Playback Feature Failure
+153,app_review,Feature Request,Medium,N/A,Add Advanced Filtering Options
+154,app_review,Bug,Medium,Device: iPad. Landscape mode functionality issues,iPad Landscape Mode Compatibility
+155,app_review,Bug,High,Microphone permissions not functioning despite being granted,Microphone Permission System Failure
+156,app_review,Praise,Low,N/A,Positive Feedback - App Performance and Value
+157,app_review,Spam,Low,Random keyboard characters and nonsensical text,Spam Review - Keyboard Mashing
+158,app_review,Feature Request,Medium,N/A,Add iCloud Synchronization Support
+159,app_review,Feature Request,Medium,N/A,Add Voice Commands for Hands-Free Operation
+160,app_review,Bug,High,Settings menu completely inaccessible and non-functional,Settings Menu Complete Failure
+161,app_review,Praise,Low,N/A,Positive Feedback - Features and Developer Care
+162,app_review,Bug,Medium,Device: iPhone. Font size accessibility issue,Font Size Accessibility Problem
+163,app_review,Feature Request,Medium,N/A,Improve App Navigation and Organization
+164,app_review,Feature Request,Medium,N/A,Add External Keyboard and Mouse Support for iPad
+165,app_review,Bug,Critical,Camera integration completely broken - main feature failure,Critical Camera Integration Failure
+166,app_review,Praise,Low,N/A,Positive User Experience - Interface and Features
+167,app_review,Spam,Low,Work from home promotional scam content,Spam Review - Work From Home Scam
+168,app_review,Feature Request,Medium,N/A,Add Help Documentation and Tutorial System
+169,app_review,Feature Request,Medium,N/A,Add Android Home Screen Widget Support
+170,app_review,Bug,Medium,Location services not functioning despite proper permissions,Location Services Failure
+171,app_review,Praise,Low,N/A,Positive Feedback - Functionality and Value
+172,app_review,Bug,High,Push notification system completely non-functional,Push Notification System Failure
+173,app_review,Feature Request,Medium,N/A,Modernize User Interface Design
+174,app_review,Feature Request,Medium,N/A,Add Direct Printing Capability
+175,app_review,Bug,Critical,Bluetooth connectivity completely broken for all devices,Critical Bluetooth Connectivity Failure
+176,app_review,Praise,Low,N/A,Positive User Experience - Design and Performance
+177,app_review,Spam,Low,Random characters and nonsensical spam content,Spam Review - Random Character String
+178,app_review,Feature Request,Medium,N/A,Improve Customer Support with Live Chat
+179,app_review,Feature Request,Medium,N/A,Add Spotify Integration for Music Features
+180,app_review,Bug,Critical,File upload functionality completely broken,Critical File Upload System Failure
+181,app_review,Praise,Low,N/A,Positive Feedback - App and Customer Service
+182,app_review,Complaint,Medium,N/A,Subscription Auto-Renewal Transparency Issues
+183,app_review,Feature Request,Medium,N/A,Add More Customization and Theme Options
+184,app_review,Feature Request,Medium,N/A,Add Siri Integration for Voice Commands
+185,app_review,Bug,Critical,Multi-touch gestures completely broken on tablet devices,Critical Touch Gesture System Failure
+186,app_review,Praise,Low,N/A,Positive Feedback - Overall App Experience
+187,app_review,Spam,Low,Diet pill promotional scam content,Spam Review - Diet Pill Scam
+188,app_review,Bug,Medium,App startup time excessive (30+ seconds),App Launch Performance Issue
+189,app_review,Feature Request,Medium,N/A,Add Android Split-Screen Mode Support
+190,app_review,Bug,Medium,Text input functionality buggy with cursor issues,Text Input System Bugs
+191,app_review,Praise,Low,N/A,Positive User Experience - Design and Reliability
+192,app_review,Bug,Medium,Device: Portrait mode. Photo rotation issues,Photo Orientation Bug in Portrait Mode
+193,app_review,Feature Request,Medium,N/A,Improve Accessibility Features for Visually Impaired
+194,app_review,Feature Request,Medium,N/A,Add Apple Pencil Support for iPad
+195,app_review,Bug,High,Network connectivity issues despite strong connection,Network Error Despite Good Connection
+196,app_review,Praise,Low,N/A,Positive User Experience and Customer Support
+197,app_review,Spam,Low,Random characters and nonsensical spam text,Spam Review - Random Character Spam
+198,app_review,Feature Request,Medium,N/A,Improve Integration with Other Apps
+199,app_review,Feature Request,Medium,N/A,Add Android Auto Integration Support
+200,app_review,Complaint,High,"App not functioning as advertised, refund issues",Product Functionality and Refund Process Issues

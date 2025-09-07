@@ -1,0 +1,9 @@
+crewai
+openai
+ddgs
+duckduckgo-search
+pandas
+beautifulsoup4
+python-dotenv
+streamlit
+crewai-tools
